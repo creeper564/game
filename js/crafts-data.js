@@ -67,6 +67,31 @@ window.GK_ITEMS = {
     wiki: "Paper.png",
     description: "Permet de réclamer un territoire.",
   },
+    diamond_block: {
+    name: "Bloc de diamant",
+    wiki: "Block_of_Diamond.png",
+    description: "Bloc de diamant",
+  },
+  netherite_ingot: {
+    name: "Lingot de Netherite",
+    wiki: "Netherite_Ingot.png",
+    description: "Lingot de Netherite",
+  },
+  emerald_block: {
+    name: "Bloc d'émeraude",
+    wiki: "Block_of_Emerald.png",
+    description: "Bloc d'émeraude",
+  },
+  paper: {
+    name: "Papier",
+    wiki: "Paper.png",
+    description: "Papier",
+  },
+  echo_shard: {
+    name: "Éclat résonnant",
+    wiki: "Echo_Shard.png",
+    description: "Éclat résonnant",
+  },
 
   /* ---------- FasterHoppers (icône wiki : entonnoir) ---------- */
   hopper_slowest: {
