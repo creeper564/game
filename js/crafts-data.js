@@ -62,6 +62,11 @@ window.GK_ITEMS = {
     wiki: "Diamond.png",
     description: "Diamant vanille",
   },
+    claim_scroll: {
+    name: "Parchemin de territoire",
+    wiki: "Paper.png",
+    description: "Permet de réclamer un territoire.",
+  },
 
   /* ---------- FasterHoppers (icône wiki : entonnoir) ---------- */
   hopper_slowest: {
@@ -181,5 +186,17 @@ window.GK_CRAFTS = [
       "diamond", "redstone", "diamond",
     ],
     result: { item: "hopper_extreme", count: 1 },
+  },
+    {
+    id: "parchemin_territoire",
+    name: "Parchemin de territoire",
+    category: "Territoire",
+    description: "Un parchemin permettant de réclamer un territoire.",
+    grid: [
+      "diamond_block", "netherite_ingot", "diamond_block",
+      "emerald_block", "paper", "emerald_block",
+      "echo_shard", "netherite_ingot", "echo_shard",
+    ],
+    result: { item: "claim_scroll", count: 1 },
   },
 ];
