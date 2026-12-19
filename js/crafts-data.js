@@ -107,6 +107,25 @@ window.GK_ITEMS = {
     wiki: "Echo_Shard.png",
     description: "Éclat résonnant",
   },
+  
+  claim_scroll_150: {
+    name: "Parchemin de territoire amélioré",
+    wiki: "Paper.png",
+    description: "Permet de réclamer 150 blocs de territoire.",
+  },
+
+  claim_scroll_200: {
+    name: "Parchemin de territoire supérieur",
+    wiki: "Paper.png",
+    description: "Permet de réclamer 200 blocs de territoire.",
+  },
+
+  claim_scroll_250: {
+    name: "Parchemin de territoire légendaire",
+    wiki: "Paper.png",
+    description: "Permet de réclamer 250 blocs de territoire.",
+  },
+
 
   /* ---------- Item personnalisé ---------- */
 
@@ -317,5 +336,62 @@ window.GK_CRAFTS = [
       count: 1,
     },
   },
+  
+  /* ---------- Territoire ---------- */
+
+  {
+    id: "parchemin_territoire_150",
+    name: "Parchemin de territoire amélioré",
+    category: "Territoire",
+    description: "Amélioration du parchemin de 100 blocs. Permet de réclamer 150 blocs.",
+
+    grid: [
+      "diamond", null, "diamond",
+      "emerald", "claim_scroll", "emerald",
+      null, "paper", null,
+    ],
+
+    result: {
+      item: "claim_scroll_150",
+      count: 1,
+    },
+  },
+
+  {
+    id: "parchemin_territoire_200",
+    name: "Parchemin de territoire supérieur",
+    category: "Territoire",
+    description: "Amélioration du parchemin de 150 blocs. Permet de réclamer 200 blocs.",
+
+    grid: [
+      "diamond", "netherite_ingot", "diamond",
+      "emerald", "claim_scroll_150", "emerald",
+      null, "paper", null,
+    ],
+
+    result: {
+      item: "claim_scroll_200",
+      count: 1,
+    },
+  },
+
+  {
+    id: "parchemin_territoire_250",
+    name: "Parchemin de territoire légendaire",
+    category: "Territoire",
+    description: "Amélioration du parchemin de 200 blocs. Permet de réclamer 250 blocs.",
+
+    grid: [
+      null, "diamond_block", null,
+      "echo_shard", "claim_scroll_200", "echo_shard",
+      null, "paper", null,
+    ],
+
+    result: {
+      item: "claim_scroll_250",
+      count: 1,
+    },
+  },
+
 
 ];
